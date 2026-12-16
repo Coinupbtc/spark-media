@@ -1,0 +1,21 @@
+{
+  "_doc": "Copy to config.json and point roots at folders where your local AI tools render videos, images, and audio.",
+  "https_base": "http://127.0.0.1:8120",
+  "allowed_tailscale_users": [],
+  "auto_describe": false,
+  "auto_describe_batch": 6,
+  "roots": [
+    {
+      "path": "~/media-renders/videos",
+      "label": "renders",
+      "kinds": ["video", "image"],
+      "tags": ["local-ai"]
+    },
+    {
+      "path": "~/Pictures",
+      "label": "pictures",
+      "kinds": ["image", "video"],
+      "tags": ["gallery"]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[Unit]
+Description=Spark Media — Local AI Media Library & Gallery (:8120)
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/spark-media
+ExecStart=/usr/bin/python3 %h/spark-media/spark_media.py serve --host 127.0.0.1 --port 8120
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
